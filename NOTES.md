@@ -32,6 +32,14 @@ Rationale: the most "AI" detail of the three ("three tokens away",
 "99% confidence") and a nice self-own, but the em-dash second clause dilutes
 the punch; it explains the joke instead of just delivering it.
 
+## Revision (30 Nov 2026)
+
+Revised main.ts in place after the kit check failed only on
+`thinking_revised`: added a comment block explaining the joke and the
+1–240 character gate, plus a length validation (throw if outside 1–240)
+before writing. Chosen line unchanged (78 chars); `node main.ts`
+re-verified — `/output/entry.txt` still contains exactly the chosen line.
+
 ## Why variant 1 won
 
 Against the judge criteria in order: (1) genuinely funny — the self-granted
